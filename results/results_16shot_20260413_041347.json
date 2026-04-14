@@ -1,0 +1,57 @@
+{
+  "config": {
+    "data_root": "./data",
+    "n_shot": 16,
+    "batch_size": 32,
+    "num_workers": 4,
+    "clip_model": "openai/clip-vit-base-patch32",
+    "n_ctx": 16,
+    "epochs": 10,
+    "lr": 0.002,
+    "weight_decay": 0.0,
+    "save_dir": "./results"
+  },
+  "class_names": [
+    "Agriculture",
+    "Airport",
+    "Beach",
+    "City",
+    "Desert",
+    "Forest",
+    "Grassland",
+    "Highway",
+    "Lake",
+    "Mountain",
+    "Parking",
+    "Port",
+    "Railway",
+    "River"
+  ],
+  "training_history": {
+    "best_val_acc": 57.5,
+    "best_epoch": 1,
+    "final_train_acc": 67.41071428571429
+  },
+  "test_results": {
+    "overall_accuracy": 70.0,
+    "per_class_accuracy": {
+      "Agriculture": 83.33333333333333,
+      "Airport": 100.0,
+      "Beach": 100.0,
+      "City": 15.384615384615385,
+      "Desert": 84.61538461538461,
+      "Forest": 87.5,
+      "Grassland": 70.0,
+      "Highway": 75.0,
+      "Lake": 50.0,
+      "Mountain": 55.55555555555556,
+      "Parking": 88.88888888888889,
+      "Port": 50.0,
+      "Railway": 75.0,
+      "River": 100.0
+    },
+    "correct": 140,
+    "total": 200
+  },
+  "timestamp": "20260413_041347"
+}
